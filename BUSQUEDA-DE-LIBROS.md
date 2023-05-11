@@ -1,4 +1,4 @@
-BSUQUEDA DE LIBROS: Como usuario de la tienda virtual de libros, quiero poder buscar libros de manera rápida y efectiva para encontrar aquellos que me interesan.
+BUsQUEDA DE LIBROS: Como usuario de la tienda virtual de libros, quiero poder buscar libros de manera rápida y efectiva para encontrar aquellos que me interesan.
 
 Criterios de Aceptación:
 
